@@ -129,7 +129,7 @@ They locate their inputs by **result-root names**, which follow the layout of th
 | `fig6_jointmask/`, `e12_dose/` | joint masking, dose response | `29_…`, `22_…` |
 
 **Rebuild route.** From built benchmark FASTAs and the recorded model snapshots, run
-`python 补充计算/run_standard_evaluation.py` to create the six standard sets' embeddings, prediction
+`python job_scripts/补充计算/run_standard_evaluation.py` to create the six standard sets' embeddings, prediction
 vectors and baseline checkpoints in the expected layout. Then use the transfer and perturbation entries
 in [NUMERICAL_INDEX.md](NUMERICAL_INDEX.md). The existing server result trees have no recorded public
 download link. Users with the corresponding files can place or symlink them into the paths above.
